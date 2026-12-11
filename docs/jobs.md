@@ -8,9 +8,9 @@
 | Brand | NOVA POWER & GAS |
 | Website | http://novapg.ro/ |
 | Career | https://vreaulanova.ro/posturi-disponibile |
-| LastScraped | 2026-12-10 |
+| LastScraped | 2026-12-11 |
 
-## Jobs (9)
+## Jobs (12)
 
 ### Automatist de Proces
 
@@ -28,6 +28,18 @@
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/9E9wKPiOUT](https://electrogrup.applytojob.com/apply/jobs/details/9E9wKPiOUT)
 - **Location**: Bucuresti
+- **Status**: scraped
+
+### Asistent Contractare Online
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/AR1JKskENt](https://electrogrup.applytojob.com/apply/jobs/details/AR1JKskENt)
+- **Location**: Bucuresti
+- **Status**: scraped
+
+### Asistent Contractare Online
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/r63IpuCaMe](https://electrogrup.applytojob.com/apply/jobs/details/r63IpuCaMe)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Dispecer Energetic de Centrala
@@ -60,6 +72,12 @@
 - **Location**: Bucuresti
 - **Status**: scraped
 
+### Specialist Relatii Prosumatori
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/AXqR7GZ5QH](https://electrogrup.applytojob.com/apply/jobs/details/AXqR7GZ5QH)
+- **Location**: Cluj-Napoca
+- **Status**: scraped
+
 ### Specialist Trading Gaze Naturale
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/f9kMY572pl](https://electrogrup.applytojob.com/apply/jobs/details/f9kMY572pl)
@@ -67,4 +85,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-10T21:27:49Z_
+_Generated at 2026-12-11T22:29:15Z_
