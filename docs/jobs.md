@@ -8,7 +8,7 @@
 | Brand | NOVA POWER & GAS |
 | Website | http://novapg.ro/ |
 | Career | https://vreaulanova.ro/posturi-disponibile |
-| LastScraped | 2026-12-22 |
+| LastScraped | 2026-12-23 |
 
 ## Jobs (12)
 
@@ -44,7 +44,7 @@
 
 ### Dispecer Energetic de Centrala
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/war0SBYryL](https://electrogrup.applytojob.com/apply/jobs/details/war0SBYryL)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/zH89H4DyaI](https://electrogrup.applytojob.com/apply/jobs/details/zH89H4DyaI)
 - **Location**: Campia Turzii
 - **Status**: scraped
 
@@ -85,4 +85,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-22T13:00:44Z_
+_Generated at 2026-12-23T12:45:13Z_
