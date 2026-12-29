@@ -8,13 +8,13 @@
 | Brand | NOVA POWER & GAS |
 | Website | http://novapg.ro/ |
 | Career | https://vreaulanova.ro/posturi-disponibile |
-| LastScraped | 2026-12-28 |
+| LastScraped | 2026-12-29 |
 
 ## Jobs (12)
 
 ### Automatist de Proces
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/hB97nINmjj](https://electrogrup.applytojob.com/apply/jobs/details/hB97nINmjj)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/gk3oxq4kq9](https://electrogrup.applytojob.com/apply/jobs/details/gk3oxq4kq9)
 - **Location**: Campia Turzii
 - **Status**: scraped
 
@@ -26,7 +26,7 @@
 
 ### Specialist Vanzari BRM
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/9E9wKPiOUT](https://electrogrup.applytojob.com/apply/jobs/details/9E9wKPiOUT)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/pD5heR5Uts](https://electrogrup.applytojob.com/apply/jobs/details/pD5heR5Uts)
 - **Location**: Bucuresti
 - **Status**: scraped
 
@@ -85,4 +85,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-28T14:54:23Z_
+_Generated at 2026-12-29T14:01:47Z_
