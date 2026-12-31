@@ -8,7 +8,7 @@
 | Brand | NOVA POWER & GAS |
 | Website | http://novapg.ro/ |
 | Career | https://vreaulanova.ro/posturi-disponibile |
-| LastScraped | 2026-12-30 |
+| LastScraped | 2026-12-31 |
 
 ## Jobs (12)
 
@@ -85,4 +85,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-30T13:14:14Z_
+_Generated at 2026-12-31T13:31:46Z_
